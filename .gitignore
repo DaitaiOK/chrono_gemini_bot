@@ -1,0 +1,12 @@
+# Secrets
+.env
+config/settings.json
+
+# Caches & Logs
+__pycache__/
+logs/
+*.log
+*.pyc
+
+# Screenshots
+screenshots/

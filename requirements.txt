@@ -1,0 +1,6 @@
+pyautogui
+SpeechRecognition
+PyAudio; platform_system != "Linux"
+google-generativeai
+python-dotenv
+Pillow
